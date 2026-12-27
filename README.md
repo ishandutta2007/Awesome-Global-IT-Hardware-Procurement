@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Hardware Procurement (Deel IT)](https://deel.com)**  
-
-  Global IT procurement and lifecycle platform automating local hardware purchasing, custom MDM pre-provisioning, customs clearance, and worldwide delivery across 130+ countries.
-
-
-
-- **[Hofy](https://hofy.com)**  
-
-  International remote equipment provisioning platform offering pre-vetted local hardware catalogs, ergonomic home-office kits, global shipping, and device recovery.
-
-
-
-- **[Firstbase](https://firstbase.com)**  
-
-  End-to-end physical IT operations platform automating global hardware procurement, warehouse storage, zero-touch deployment, warranty repairs, and offboarding retrieval.
-
-
-
-- **[GroWrk](https://growrk.com)**  
-
-  Global IT asset lifecycle and procurement platform enabling companies to buy, lease, store, deploy, and retrieve laptops locally across 150+ countries.
-
-
-
-- **[Allwhere](https://allwhere.co)**  
-
-  Distributed workforce hardware procurement and logistics platform streamlining laptop ordering, branded onboarding kits, global storage depots, and secure device returns.
-
-
-
-- **[Quipt](https://getquipt.com)**  
-
-  Global IT hardware procurement and management platform simplifying cross-border device purchasing, pre-deployment configuration, and employee equipment stipends.
-
-
-
-- **[Rippling Inventory Management](https://rippling.com)**  
-
-  HRIS-integrated IT procurement and inventory system automatically ordering, configuring, shipping, and storing employee laptops triggered by hiring and offboarding workflows.
-
-
-
-- **[Electric](https://electric.ai)**  
-
-  Standardized IT procurement and device management platform automating laptop purchasing, custom image deployment, real-time inventory tracking, and employee support.
-
-
-
-- **[CDW Amplified Services](https://cdw.com)**  
-
-  Enterprise IT solutions provider offering global hardware sourcing, custom staging/imaging centers, supply chain logistics, and lifecycle deployment services.
-
-
-
-- **[Zones](https://zones.com)**  
-
-  Global IT solution provider delivering international hardware procurement, multi-country configuration centers, supply chain management, and workplace modernization.
+| Platform | Description | Company Size (Revenue / Valuation) | Pricing (Starting Tier) | Free Tier / Trial Limit |
+| :--- | :--- | :--- | :--- | :--- |
+| **[CDW Amplified Services](https://cdw.com)** | Enterprise IT solutions provider offering global hardware sourcing, custom staging/imaging centers, supply chain logistics, and lifecycle deployment services. | ~$24.5B TTM revenue (~$23.2B–$23.5B market cap) | Custom enterprise quote (education SaaS add-on bundles priced per student/domain tier; hardware & services scoped per project) | No self-serve free trial; vendor-backed Proof of Concepts (PoCs) and pilot programs available via CDW account team |
+| **[Deel Hardware Procurement (Deel IT)](https://deel.com)** | Global IT procurement and lifecycle platform automating local hardware purchasing, custom MDM pre-provisioning, customs clearance, and worldwide delivery across 130+ countries. | $17.3B valuation (~$1.4B–$1.5B ARR run-rate) | $0/mo (Essentials Plan); Pro / Device Lifecycle Management starts at ~$10–$18/device/mo | Free-forever Essentials Plan ($0 subscription/setup fee, includes basic procurement, rentals & Asset Tracker); no self-serve trial for paid DLM |
+| **[Rippling Inventory Management](https://rippling.com)** | HRIS-integrated IT procurement and inventory system automatically ordering, configuring, shipping, and storing employee laptops triggered by hiring and offboarding workflows. | $16.8B valuation ($1B+ ARR) | Starts at ~$8–$10/user/mo (base platform PEPM; IT Cloud & Inventory Management added via custom quote) | No self-serve free tier or free trial; guided interactive demos via sales |
+| **[Zones](https://zones.com)** | Global IT solution provider delivering international hardware procurement, multi-country configuration centers, supply chain management, and workplace modernization. | ~$2.5B–$3.2B annual revenue (privately held) | Custom B2B enterprise contract pricing (tailored procurement & managed services quotes; no public flat rate) | No free hardware trial; coordinates vendor-backed software evaluations, PoCs, and cloud-readiness assessments |
+| **[Electric](https://electric.ai)** | Standardized IT procurement and device management platform automating laptop purchasing, custom image deployment, real-time inventory tracking, and employee support. | ~$1B valuation (~$70M–$75M+ ARR) | $0/user/mo (Free Plan); Essentials starts at $10/user/mo; Pro (IT Hub) at $25/user/mo | Free-forever plan ($0/user/mo for basic hardware visibility & asset tracking); no time-bound free trial for paid tiers |
+| **[Firstbase](https://firstbase.com)** | End-to-end physical IT operations platform automating global hardware procurement, warehouse storage, zero-touch deployment, warranty repairs, and offboarding retrieval. | $65.2M total VC funding (acquired by AppDirect in Dec 2024; valuation undisclosed) | ~$30–$60/employee/mo platform fee (quote-based; hardware, shipping & storage billed separately) | No free tier or free trial; sales-led demo & consultation only |
+| **[Hofy](https://hofy.com)** | International remote equipment provisioning platform offering pre-vetted local hardware catalogs, ergonomic home-office kits, global shipping, and device recovery. | ~$17.6M–$30.2M pre-acquisition funding (acquired by Deel in July 2024; integrated into Deel IT) | ~$49/user/mo starter bundle under Deel IT (hardware, shipping & store fees billed separately) | No standalone free tier or self-serve trial; product demos & onboarding via Deel IT |
+| **[GroWrk](https://growrk.com)** | Global IT asset lifecycle and procurement platform enabling companies to buy, lease, store, deploy, and retrieve laptops locally across 150+ countries. | ~$11.7M estimated annual revenue (privately held) | $0/mo platform fee (A La Carte pay-per-order for <50 employees); Flex Plan starts at ~$449/mo + ~$7–$10/seat/mo | Free-forever A La Carte platform access ($0/mo SaaS fee, pay per order/logistics); no self-serve trial for Flex Plan |
+| **[Allwhere](https://allwhere.co)** | Distributed workforce hardware procurement and logistics platform streamlining laptop ordering, branded onboarding kits, global storage depots, and secure device returns. | $9.5M Seed funding (revenue & valuation undisclosed) | Pay-as-you-go / quote-based (fixed per-device logistics fees for storage, deployment & retrieval + retail/near-cost hardware) | No self-serve free tier or free trial; offers tailored ROI assessments and guided consultations |
+| **[Quipt](https://getquipt.com)** | Global IT hardware procurement and management platform simplifying cross-border device purchasing, pre-deployment configuration, and employee equipment stipends. | Privately held boutique platform (revenue & valuation undisclosed) | Custom quote-based pricing (tailored to catalog size, order volume & integration scope) | No self-serve free tier or free trial; personalized product demo via sales |
 
 
 
